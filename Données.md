@@ -26,3 +26,7 @@ Lien de téléchargement: https://developer.ibm.com/exchanges/data/all/publaynet
 Repo GitHub: https://github.com/ibm-aur-nlp/PubLayNet 
 Le schéma d'annotation pourrait être une bonne source d'inspiration. 
 The size of the dataset is comparable to established computer vision datasets, containing over 360 thousand document images, where typical document layout elements are annotated. 
+
+## Données de l'INPI 
+Jurisprudence et décisions d'oppositions : PDF numériques 
+https://www.data.gouv.fr/fr/datasets/jurisprudence-et-decisions-dopposition/ 

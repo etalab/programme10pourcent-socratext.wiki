@@ -17,3 +17,12 @@ Jean-Baptiste ?
 ## Les délibérations / avis de la HATPV
 Environ 150 PDF numériques 
 Facilement scrapable sur https://www.hatvp.fr/consulter-les-deliberations-et-avis/ 
+
+## PubLayNet : jeu de données annotée produit par IBM pour la segementation et la compréhension de docuemnts
+
+Format image (jpg)
+A priori principalement en anglais. 
+Lien de téléchargement: https://developer.ibm.com/exchanges/data/all/publaynet/
+Repo GitHub: https://github.com/ibm-aur-nlp/PubLayNet 
+Le schéma d'annotation pourrait être une bonne source d'inspiration. 
+The size of the dataset is comparable to established computer vision datasets, containing over 360 thousand document images, where typical document layout elements are annotated. 

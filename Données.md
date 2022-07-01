@@ -3,8 +3,8 @@
 
 ## Jeu de données de CV (en anglais) 
 https://github.com/arefinnomi/curriculum_vitae_data 
-2264 PDF 
-1296 doc word
+* 2264 PDF 
+* 1296 doc word
 
 ## Jeu de données de fiches de poste 
 Jean-Baptiste ? 
@@ -15,17 +15,19 @@ Jean-Baptiste ?
 * dataset (pour le hackathon HAS) avec les pdfs mais par thématique, donc on peut télécharger que les des Recommandations de bonnes pratiques (~800Mb). [Dataset](https://www.data.gouv.fr/fr/datasets/627246af9e0377f18d4cdb48/) et [Ressource](https://www.data.gouv.fr/fr/datasets/r/04cad6bc-86d0-4052-9ae1-cf807334b240)
 
 ## Les délibérations / avis de la HATPV
-Environ 150 PDF numériques 
-Facilement scrapable sur https://www.hatvp.fr/consulter-les-deliberations-et-avis/ 
+* Environ 150 PDF numériques 
+* Facilement scrapable sur https://www.hatvp.fr/consulter-les-deliberations-et-avis/ 
 
 ## PubLayNet : jeu de données annotée produit par IBM pour la segementation et la compréhension de docuemnts
 
-Format image (jpg)
-A priori principalement en anglais. 
-Lien de téléchargement: https://developer.ibm.com/exchanges/data/all/publaynet/
-Repo GitHub: https://github.com/ibm-aur-nlp/PubLayNet 
-Le schéma d'annotation pourrait être une bonne source d'inspiration. 
-The size of the dataset is comparable to established computer vision datasets, containing over 360 thousand document images, where typical document layout elements are annotated. 
+* Format image (jpg)
+* A priori principalement en anglais. 
+* Lien de téléchargement: https://developer.ibm.com/exchanges/data/all/publaynet/
+* Repo GitHub: https://github.com/ibm-aur-nlp/PubLayNet 
+* Lien vers l'article : https://arxiv.org/abs/1908.07836 
+* Le schéma d'annotation pourrait être une bonne source d'inspiration. 
+* La taille du jeu de données est comparable aux jeux de données de computer vision, avec plus de 360 000 images, où les éléments typiques de la mise en page du document sont annotés. 
+
 
 ## Données de l'INPI 
 Jurisprudence et décisions d'oppositions : PDF numériques 

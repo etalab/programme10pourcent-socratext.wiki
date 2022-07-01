@@ -1,0 +1,1 @@
+![](/images/schema_extraction.png)

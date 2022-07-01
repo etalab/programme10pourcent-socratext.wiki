@@ -1,1 +1,1 @@
-![](/images/schema_extraction.png)
+![](https://github.com/etalab-ia/Socratext/blob/master/images/schema_extraction.png)

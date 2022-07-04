@@ -1,8 +1,15 @@
 ## Logiciels d'annotation 
 
 ### LabelStudio 
-`
 
 * Labelling set up OCR : n'applique pas nativement de modèle, permet de sélectionner des zones dans un texte (que l'on peut labeliser en texte, handwritten, ou autre catégorie que l'on peut définir)
 * Labelling set up ComputerVision/Bounding boxes: peut-être utilisée après avoir fait tourner un modèle d'OCR (doctr par exemple) puis pour labéliser certains mots (avec les tags que l'on peut définir)
 * Pour les PDF numérisés, il faut au préalable les convertir en fichier texte pour utiliser le "labelling set up" NER pour extraire de l'info (avec des tags que l'on peut définir)
+
+### PAWLS: PDF Annotation With Labels and Structure
+
+Démo ici : https://pawls.apps.allenai.org/
+Article ici : (également dans la section Annotation sur Zotero) : https://aclanthology.org/2021.acl-demo.31/ 
+Source code : https://github.com/allenai/pawls
+
+PAWLS supports span-based textual annotation, N-ary relations and freeform, non-textual bounding boxes, all of which can be exported in convenient formats for training multi-modal machine learning models.

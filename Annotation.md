@@ -6,6 +6,8 @@
 * Labelling set up ComputerVision/Bounding boxes: peut-être utilisée après avoir fait tourner un modèle d'OCR (doctr par exemple) puis pour labéliser certains mots (avec les tags que l'on peut définir)
 * Pour les PDF numérisés, il faut au préalable les convertir en fichier texte pour utiliser le "labelling set up" NER pour extraire de l'info (avec des tags que l'on peut définir)
 
+A tester : la fonctionnalité de pré-annotation par un modèle de ML. 
+
 ### PAWLS: PDF Annotation With Labels and Structure
 
 Démo ici : https://pawls.apps.allenai.org/

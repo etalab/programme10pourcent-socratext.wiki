@@ -13,3 +13,5 @@ Article ici : (également dans la section Annotation sur Zotero) : https://aclan
 Source code : https://github.com/allenai/pawls
 
 PAWLS supports span-based textual annotation, N-ary relations and freeform, non-textual bounding boxes, all of which can be exported in convenient formats for training multi-modal machine learning models.
+
+![](https://github.com/etalab-ia/Socratext/blob/master/images/PAWLS.png)

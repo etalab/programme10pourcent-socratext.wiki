@@ -7,12 +7,23 @@ Limitation : si on part de jeux de données PDF numériques : on aura pas les pr
 Eléments à extraire : 
 * nom 
 * prénom 
+* genre 
+* date de naissance
+* nom du métier 
+* permis 
 * mail 
 * nationalité 
-* Langues 
-* formation (niveau, )
-* compétence 
+* langues 
+* formation (niveau d'études, domaine de formation)
+* compétences
+* hobbies 
 
+Question: 
+Comment traiter les picto / éléments graphiques (logos pour les langages de programmation, visuels pour le niveau en langue (jauges, étoiles), etc.)
+
+
+
+Logiciel d'annotation: tester PAWLS 
 
 Traduction :  tester https://github.com/facebookresearch/fairseq (couteux mais marche bien) - éventuellement Deeple (moins coûteux mais marche moins bien).
 On est sur des PDF numériques, donc on pourrait les traduire directement 

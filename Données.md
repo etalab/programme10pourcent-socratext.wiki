@@ -34,3 +34,7 @@ Jean-Baptiste ?
 https://github.com/arefinnomi/curriculum_vitae_data 
 * 2264 PDF 
 * 1296 doc word
+
+## Jeu de données annotées de ticket de caisse 
+
+https://github.com/clovaai/cord 

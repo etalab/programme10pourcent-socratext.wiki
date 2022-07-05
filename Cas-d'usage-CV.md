@@ -17,6 +17,7 @@ Eléments à extraire :
 * formation (niveau d'études, domaine de formation)
 * compétences
 * hobbies 
+* exemple
 
 Question: 
 Comment traiter les picto / éléments graphiques (logos pour les langages de programmation, visuels pour le niveau en langue (jauges, étoiles), etc.)

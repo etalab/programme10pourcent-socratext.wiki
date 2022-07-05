@@ -18,6 +18,7 @@ https://www.data.gouv.fr/fr/datasets/jurisprudence-et-decisions-dopposition/
 - Fiche de postes : scraper Place de l'Empoi public (on peut générer des PDF pour chaque offre via le site)
 Jean-Baptiste ? 
 
+## Investissements publics localisés (voir ceux de la ville de Paris)
 
 ## PubLayNet : jeu de données annotée produit par IBM pour la segementation et la compréhension de docuemnts
 

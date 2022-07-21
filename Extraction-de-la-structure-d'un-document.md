@@ -20,6 +20,7 @@ la structure peut bouger donc difficile de le faire avec des expressions réguli
 ## TO DO
 - tester grobid papiers sc -> Pavel a testé mais ca marche pas bien. Arrive à trouver les entêtes mais marche mal pour le reste. 
 - annotation à réaliser pour réentrainer ? voir si on peut utiliser https://github.com/allenai/pawls  
+- Pour définir le schéma, voir schéma ODD de grobid pour les sc papers: https://github.com/kermitt2/grobid/blob/master/grobid-home/schemas/odd/Grobid.odd et possibilité d'utiser Roma pour définir un schéma ODD customisé : https://roma2.tei-c.org/
 - Etudier la structure des doc pour vérifier la pertinence d'utilier ce type de modèle (et notamment valider l'hypothèse de "c'est pas faisable avec des regex simples")
 - Lister quels sont les étapes pour entrainer un modèle Grobid
    

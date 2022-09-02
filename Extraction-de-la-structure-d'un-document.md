@@ -23,4 +23,20 @@ la structure peut bouger donc difficile de le faire avec des expressions réguli
 - Pour définir le schéma, voir schéma ODD de grobid pour les sc papers: https://github.com/kermitt2/grobid/blob/master/grobid-home/schemas/odd/Grobid.odd et possibilité d'utiser Roma pour définir un schéma ODD customisé : https://roma2.tei-c.org/
 - Etudier la structure des doc pour vérifier la pertinence d'utilier ce type de modèle (et notamment valider l'hypothèse de "c'est pas faisable avec des regex simples")
 - Lister quels sont les étapes pour entrainer un modèle Grobid
-   
+
+
+## Annotation 
+
+Schéma envisagé pour la HAS 
+### Entêtes 
+- Logo 
+- Titre 
+- Sous-tire
+- Date 
+
+### Corps du texte 
+- Titre niveau 1
+- Titre niveau 2
+- Texte correspondant au titre du niveau max
+
+### Notes de bas de pages + les relier au corps du texte

@@ -11,7 +11,7 @@ Etapes de preprocessing:
 - Croper l'image (rectangle)
 - Détection de lignes
 
-Faire un app pour démo du preprocessing -> Kim 
+Faire un app pour démo du preprocessing -> Antoine 
 
 Tester l'implémentation du modèle LayoutLM sur CORD en s'inspirant de [cet exemple](https://github.com/omarsou/layoutlm_CORD/blob/main/layoutlm.ipynb) -> Jules 
 

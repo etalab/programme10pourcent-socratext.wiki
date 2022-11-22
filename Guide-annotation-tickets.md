@@ -5,7 +5,7 @@
 - magasin: le nom de l'enseigne dont est issu le ticket de caisse (si le nom du magasin appart deux fois, il suffit de le tagguer une fois). Si le type de magasin apparait juste avant le nom ("restaurant Chez Raymond"), on taggue également le type.
 - item_name: pour chaque ligne d'achat, le nom de l'item (si plusieurs boites, tagguer chacune des boites)
 - item_unit_price: le prix à l'unité (si un seul article acheté, il sera confondu avec le item_total_price, lorsque c'est le cas et lorsqu'il n'y a qu'un seul prix affiché dans la ligne, mettre le tag "item_total_price")
-- item_quantity : la quantité de l'item 
+- item_quantity : la quantité de l'item (peut être un entier ou un poids par exemple)
 - item_total_price : le prix total de la ligne. 
 - taux_tva : le taux de tva (pour chaque ligne, il arrive souvent que la tva soit indiquée via un code tva (voir tag ci-dessous))
 - code_tva: lorsque le taux appliqué à une ligne est indiqué via un code, tagguer par code tva. Il y aura alors un tableau de correspondance, il faudra alors tagguer les éléments du tableau avec code_tva pour le code et taux_tva pour le taux. La reconcialiation ex-post des lignes (par un traitement codé en python) permettra de reconstituer le tableau

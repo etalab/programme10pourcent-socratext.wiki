@@ -20,3 +20,4 @@
 - Quand la même info est présente plusieurs fois : on taggue seulement l'info la plus explicite (ex Total : xx euros) et il n'est pas nécessaire de mettre le tag lorsque l'information est présente une seconde fois. 
 - expliquer code / taux tva (et les traitements ex-post pour retraiter l'info à l'aide de l'identification des lignes)
 - Lorsque l'info n'est pas bien capturée par la boite (ex ) on ne la corrige pas (on cherche dans un premier temps à faire un algo qui prédit la catégorie de chaque boite et non un algo de bout en bout qui fait de l'ocr)
+- Lorsque dans la même box, on a 2*1,67 (soit la quantité et le prix unitaire), on annote la box avec item_unit_price

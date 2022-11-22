@@ -2,7 +2,7 @@
     
 ## Les labels: 
 - date : la date (jour / mois / année) de l'achat, ne pas tagguer l'heure
-- magasin: le nom de l'enseigne dont est issu le ticket de caisse (si le nom du magasin appart deux fois, il suffit de le tagguer une fois)
+- magasin: le nom de l'enseigne dont est issu le ticket de caisse (si le nom du magasin appart deux fois, il suffit de le tagguer une fois). Si le type de magasin apparait juste avant le nom ("restaurant Chez Raymond"), on taggue également le type.
 - item_name: pour chaque ligne d'achat, le nom de l'item (si plusieurs boites, tagguer chacune des boites)
 - item_unit_price: le prix à l'unité (si un seul article acheté, il sera confondu avec le item_total_price, lorsque c'est le cas et lorsqu'il n'y a qu'un seul prix affiché dans la ligne, mettre le tag "item_total_price")
 - item_quantity : la quantité de l'item 

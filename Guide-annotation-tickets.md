@@ -26,7 +26,8 @@ Une fois votre compte créé, vous devez sélectionner "Annotation Tickets" parm
 
 Vous arrivez alors sur un écran avec la liste des documents: 
 
-![](https://storage.gra.cloud.ovh.net/v1/AUTH_0f20d409cb2a4c9786c769e2edec0e06/imagespadincubateurnet/uploads/upload_1516d5f6e310b734697e3c3d97de33ad.png)
+![](https://storage.gra.cloud.ovh.net/v1/AUTH_0f20d409cb2a4c9786c769e2edec0e06/imagespadincubateurnet/uploads/upload_ec7c7b873f213f3eef39664242bf0d47.png)
+
 
 
 Cliquer sur "Label All Tasks"

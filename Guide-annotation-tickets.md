@@ -21,9 +21,8 @@ Vous allez être invité à vous créer un compte utilisateur.
 
 ### Commencer à annoter 
 
-Une fois votre compte créé, vous devez sélectionner "Annotation Bulletins de salaires" parmi les projets. 
+Une fois votre compte créé, vous devez sélectionner "Annotation Tickets" parmi les projets. 
 
-![](https://storage.gra.cloud.ovh.net/v1/AUTH_0f20d409cb2a4c9786c769e2edec0e06/imagespadincubateurnet/uploads/upload_daa1f67390ec9006c2b1bbc89e5b9422.png)
 
 Vous arrivez alors sur un écran avec la liste des documents: 
 

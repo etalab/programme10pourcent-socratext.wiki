@@ -35,14 +35,13 @@ Vous arrivez alors sur le premier document à annoter.
 
 ## Annoter les documents
 
-- Sélectionner la box correspondant au "Nom" de l'employé
-- Pour attribuer le label "nom" à cette box, nous vous conseillons d'utilier le racourci clavier correspondant (le numéro correspondant à chaque label est donné en bas de l'écran), en cliquant sur 1 de votre clavier (sans activer la majuscule et sans utiliser le pavé numérique, soit la touche: &). 
-![](https://storage.gra.cloud.ovh.net/v1/AUTH_0f20d409cb2a4c9786c769e2edec0e06/imagespadincubateurnet/uploads/upload_602d78460583f8340eb1e06835d1e336.png)
+- Sélectionner la box correspondant au "Magasin" 
+- Pour attribuer le label "Magasin" à cette box, nous vous conseillons d'utiliser le raccourci clavier correspondant (le numéro correspondant à chaque label est donné en bas de l'écran), en cliquant sur 2 de votre clavier (sans activer la majuscule et sans utiliser le pavé numérique, soit la touche: &). 
 
-Une autre possibilité est une fois la box sélectionnée, cliquer sur le label "Nom" en bas de l'écran
-- Réitérer l'opération pour les autres box à labéliser (prénom, date, entreprise)
+Une autre possibilité est une fois la box sélectionnée, cliquer sur le label "Magasin" en bas de l'écran
+- Réitérer l'opération pour les autres box à labéliser 
 
-Une fois que vous avez attribué tous les labels, cliquer sur le bouton "submit" à droite, ce qui enregistrera vos annotations et vous fera passer au prochain document à annoter. 
+Une fois que vous avez attribué tous les labels, cliquer sur le bouton "submit" à droite, ce qui enregistrera vos annotations et vous fera passer au prochain document à annoter. Pour avoir accès au bouton submit en haut à droite, il faut parfois remonter le menu déroulant qui liste l'ensemble des box du document. 
 
 Remarques: 
 - si l'élément que vous souhaitez annoter n'est pas encadré par une box, ne rien annoter du tout. 
@@ -52,7 +51,7 @@ Remarques:
 
 Autres remarques liées à la prise en main de l'outil: 
 - il arrive de créer un box par erreur, dans ce cas la supprimer en sélectionnant la box ajoutée par erreur et en appuyant sur la touche "effacer" du clavier 
-- si vous avez attribué le mauvais label à une box, il suffit de sélectionner la box et de sélectionner à nouveau le bon label (via les racourcis clavier ou les options en bas de l'écran)
+- si vous avez attribué le mauvais label à une box, il suffit de sélectionner la box et de sélectionner à nouveau le bon label (via les raccourcis clavier ou les options en bas de l'écran)
 - si vous avez attribué un label à une box qui n'est pas censée avoir de label, vous pouvez cliquer sur le bouton "Undo" en forme de flèche retour à droite de l'écran. 
 
 

@@ -31,7 +31,7 @@ Vous arrivez alors sur un écran avec la liste des documents:
 
 Cliquer sur "Label All Tasks"
 
-Vous arrivez alors sur le premier document à annoter. 
+Vous arrivez alors sur le premier document à annoter. En cliquant sur "Label all tasks" (plutôt de cliquer sur un document parmi la listee des documents), Labelstudio vous dirige vers les documents qui n'ont pas encore été annotés par d'autres annotateurs. 
 
 ## Annoter les documents
 

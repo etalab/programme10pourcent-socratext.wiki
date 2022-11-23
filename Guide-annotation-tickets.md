@@ -12,6 +12,51 @@
 - total_price: le prix total TTC incluant le symbole de la monnaie si celui-ci apparait après le prix.
 - total_price_ht: le prix total HT 
 - no_tag: lorsque vous avez attribué le mauvais tag à une box, vous pouvez revenir en arrière (avec le bouton "retour en arrière"). Si vous en apercevez après avoir déjà réalisé d'autres annotation, vous ne pouvez pas supprimer le tag mal attribué et pouvez seulement lui en attribuer un autre (soit un autre tag soit le tag "no-tag" qui correspond à aucun tag)
+## Connexion et accès aux documents à annoter 
+
+
+### Se créer un compte utilisateur 
+
+Vous allez être invité à vous créer un compte utilisateur. 
+
+### Commencer à annoter 
+
+Une fois votre compte créé, vous devez sélectionner "Annotation Bulletins de salaires" parmi les projets. 
+
+![](https://storage.gra.cloud.ovh.net/v1/AUTH_0f20d409cb2a4c9786c769e2edec0e06/imagespadincubateurnet/uploads/upload_daa1f67390ec9006c2b1bbc89e5b9422.png)
+
+Vous arrivez alors sur un écran avec la liste des documents: 
+
+![](https://storage.gra.cloud.ovh.net/v1/AUTH_0f20d409cb2a4c9786c769e2edec0e06/imagespadincubateurnet/uploads/upload_1516d5f6e310b734697e3c3d97de33ad.png)
+
+
+Cliquer sur "Label All Tasks"
+
+Vous arrivez alors sur le premier document à annoter. 
+
+## Annoter les documents
+
+- Sélectionner la box correspondant au "Nom" de l'employé
+- Pour attribuer le label "nom" à cette box, nous vous conseillons d'utilier le racourci clavier correspondant (le numéro correspondant à chaque label est donné en bas de l'écran), en cliquant sur 1 de votre clavier (sans activer la majuscule et sans utiliser le pavé numérique, soit la touche: &). 
+![](https://storage.gra.cloud.ovh.net/v1/AUTH_0f20d409cb2a4c9786c769e2edec0e06/imagespadincubateurnet/uploads/upload_602d78460583f8340eb1e06835d1e336.png)
+
+Une autre possibilité est une fois la box sélectionnée, cliquer sur le label "Nom" en bas de l'écran
+- Réitérer l'opération pour les autres box à labéliser (prénom, date, entreprise)
+
+Une fois que vous avez attribué tous les labels, cliquer sur le bouton "submit" à droite, ce qui enregistrera vos annotations et vous fera passer au prochain document à annoter. 
+
+Remarques: 
+- si l'élément que vous souhaitez annoter n'est pas encadré par une box, ne rien annoter du tout. 
+- Si l'élément que vous souhaitez annoter est compris dans 2 boxes distinctes, annoter les 2 boxes avec le label correspondant
+- Si l'élément que vous souhaitez annoter n'est que partiellement encadré par une box, l'annoter quand même: 
+
+
+Autres remarques liées à la prise en main de l'outil: 
+- il arrive de créer un box par erreur, dans ce cas la supprimer en sélectionnant la box ajoutée par erreur et en appuyant sur la touche "effacer" du clavier 
+- si vous avez attribué le mauvais label à une box, il suffit de sélectionner la box et de sélectionner à nouveau le bon label (via les racourcis clavier ou les options en bas de l'écran)
+- si vous avez attribué un label à une box qui n'est pas censée avoir de label, vous pouvez cliquer sur le bouton "Undo" en forme de flèche retour à droite de l'écran. 
+
+
 
 
 ## Quelques précisions sur des cas particuliers 

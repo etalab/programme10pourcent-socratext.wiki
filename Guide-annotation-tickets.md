@@ -9,6 +9,9 @@
 - item_total_price : le prix total de la ligne. 
 - taux_tva : le taux de tva (pour chaque ligne, il arrive souvent que la tva soit indiquée via un code tva (voir tag ci-dessous))
 - code_tva: lorsque le taux appliqué à une ligne est indiqué via un code, tagguer par code tva. Il y aura alors un tableau de correspondance, il faudra alors tagguer les éléments du tableau avec code_tva pour le code et taux_tva pour le taux. La reconcialiation ex-post des lignes (par un traitement codé en python) permettra de reconstituer le tableau
+
+![](https://storage.gra.cloud.ovh.net/v1/AUTH_0f20d409cb2a4c9786c769e2edec0e06/imagespadincubateurnet/uploads/upload_05481000fa39155483aff79d1dc5a77d.png)
+
 - total_price: le prix total TTC incluant le symbole de la monnaie si celui-ci apparait après le prix.
 - total_price_ht: le prix total HT 
 - no_tag: lorsque vous avez attribué le mauvais tag à une box, vous pouvez revenir en arrière (avec le bouton "retour en arrière"). Si vous en apercevez après avoir déjà réalisé d'autres annotation, vous ne pouvez pas supprimer le tag mal attribué et pouvez seulement lui en attribuer un autre (soit un autre tag soit le tag "no-tag" qui correspond à aucun tag)
